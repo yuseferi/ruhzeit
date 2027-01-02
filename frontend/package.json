@@ -14,7 +14,7 @@
   "dependencies": {
     "@wailsio/runtime": "3.2.0",
     "vue": "^3.5.44",
-    "vue-i18n": "^11.6.0"
+    "vue-i18n": "^11.7.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
